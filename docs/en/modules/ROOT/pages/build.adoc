@@ -7,8 +7,8 @@ While pre-built library artifacts
 can be downloaded from GitHub and the Maven Central Repository,
 some people prefer to build them from source.
 
-You can also build a local copy of the documentation (website content).
-This is useful if you are editing the content,
+You can also build a local copy of the documentation website (including HTML).
+This is useful if you are editing the documentation,
 or if your Internet access is limited or unreliable.
 
 
@@ -63,13 +63,12 @@ You can install the built artifacts to your local Maven repository:
 . Edit "docs/playbook.yml" and replace "/home/sgold/NetBeansProjects/Acorus"
   with an absolute path to your checkout directory (3 places).
 . https://docs.antora.org/antora/latest/install-and-run-quickstart/#install-nodejs[Install Node.js]
-. Install Antora:
-.. `npm i -D -E antora`
+. Install Antora: `npm i -D -E antora`
 . Run Antora:
 .. `npx antora docs/playbook.yml`
 
 After a successful build,
-the local copy of the site will be found in the "build/site" directory.
+your local copy of the site will be found in the "build/site" directory.
 
 
 == Cleanup
